@@ -26,7 +26,7 @@ jobs:
 
           VERSION=$(
             curl -fsSL \
-              https://grimler.se/termux-main/pool/main/l/libc++/ \
+              https://grimler.se/termux-main/pool/main/libc/libc++/ \
               | grep -oP 'libc\+\+_\K[0-9.]+(?=_aarch64\.deb)' \
               | sort -V \
               | tail -n1
