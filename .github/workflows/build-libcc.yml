@@ -23,16 +23,16 @@ jobs:
       matrix:
         include:
           - arch: aarch64
-            url: https://grimler.se/termux-main/pool/main/l/libc++/libc++_${{ inputs.version }}_aarch64.deb
+            url: https://grimler.se/termux-main/pool/main/libc/libc++/libc++_${{ inputs.version }}_aarch64.deb
 
           - arch: arm
-            url: https://grimler.se/termux-main/pool/main/l/libc++/libc++_${{ inputs.version }}_arm.deb
+            url: https://grimler.se/termux-main/pool/main/libc/libc++/libc++_${{ inputs.version }}_arm.deb
 
           - arch: i686
-            url: https://grimler.se/termux-main/pool/main/l/libc++/libc++_${{ inputs.version }}_i686.deb
+            url: https://grimler.se/termux-main/pool/main/libc/libc++/libc++_${{ inputs.version }}_i686.deb
 
           - arch: x86_64
-            url: https://grimler.se/termux-main/pool/main/l/libc++/libc++_${{ inputs.version }}_x86_64.deb
+            url: https://grimler.se/termux-main/pool/main/libc/libc++/libc++_${{ inputs.version }}_x86_64.deb
 
     steps:
       - uses: actions/checkout@v4
